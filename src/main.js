@@ -1,3 +1,5 @@
+import './style.css';
+
 const taskInput = document.getElementById('task-input');
 const addTaskBtn = document.getElementById('add-task-btn');
 const taskList = document.getElementById('task-list');
@@ -12,6 +14,11 @@ function addTask() {
 
     const li = document.createElement('li');
     li.textContent = taskText;
+
+    li.addEventListener('click', () => {
+        li.classList.toggle('completed');
+    });
+
     taskList.appendChild(li);
 
     taskInput.value = '';

@@ -294,3 +294,28 @@ code {
     border-right-color: var(--border);
   }
 }
+
+#task-list {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+#task-list li {
+  cursor: pointer;
+  padding: 10px;
+  border-bottom: 1px solid var(--border);
+  transition: all 0.2s ease;
+  color: var(--text-h);
+  font-size: 18px;
+}
+
+#task-list li:hover {
+  background-color: var(--accent-bg);
+}
+
+.completed {
+  text-decoration: line-through solid var(--accent) 2px !important;
+  color: #888888 !important;
+  opacity: 0.6;
+}
